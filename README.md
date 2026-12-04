@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [PlayStation Homebrew News &lpar;PS5 14.40, PS4 14.04 &amp; Kstuff-NG 1.03&rpar;](https://www.youtube.com/watch?v=b6PIeKlZUH4)
 - [Making sense out of the PS5 14.23 Jailbreak and Kstuff-NG Released!](https://www.youtube.com/watch?v=QQ-xhdnpBaE)
 - [GTA 6 on Jailbroken PS5: Import Saves + VI-Patch v1.7](https://www.youtube.com/watch?v=lLRWQhordlg)
 - [GTA 6 for JB Users: DLC Update and How to Install Patches and FPS Counters](https://www.youtube.com/watch?v=Bj5wvVkNZkE)
 - [What&#39;s real about the PS5 GTA6 JB Release?](https://www.youtube.com/watch?v=-dAFANTQUaE)
-- [A53 FPKG Support &lpar;Phase 3 Testing&rpar; Released for PS5 13.60 and more!](https://www.youtube.com/watch?v=KbqUi3u8tPo)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
