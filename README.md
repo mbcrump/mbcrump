@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
-- [GTA 6 Custom Radio: Play Your Own Music on Jailbroken PS5](https://www.youtube.com/watch?v=i1Ov8ou3CSM)
+- [Kstuff-NG 1.03 Beta: PS5 FPKG Installation Fixes](https://www.youtube.com/shorts/pOkZyX7F-kI)
+- [PS4 14.04 Update and Kernel-Dumping Claim](https://www.youtube.com/shorts/8ZUc6r2UTz8)
+- [I Added My Own Radio Station to GTA 6! &lpar;Jailbroken PS5&rpar;](https://www.youtube.com/watch?v=i1Ov8ou3CSM)
 - [PS5 14.40 Test System: GTA 6 Version Check](https://www.youtube.com/shorts/YfZlozHEnqk)
 - [PS5 Game Dumping Without an HV Exploit? Jordy Explains](https://www.youtube.com/shorts/hBa-KvxTxCs)
-- [PS5 14.40 Update: Stay on Lower Firmware](https://www.youtube.com/shorts/7a0Zb9g1BvA)
-- [PlayStation Homebrew News &lpar;PS5 14.40, PS4 14.04 &amp; Kstuff-NG 1.03&rpar;](https://www.youtube.com/watch?v=b6PIeKlZUH4)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
