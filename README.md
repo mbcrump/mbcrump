@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [GTA 6 Custom Radio: VI-Patch 1.9.2 Fixes](https://www.youtube.com/shorts/yDuqBig5DWw)
+- [From Stock Switch 2 to Homebrew using CivSwitch &lpar;Complete Guide&rpar;](https://www.youtube.com/watch?v=tjseTlrjb04)
+- [GTA 6 Frame Generation: Sword vs LPZ Research](https://www.youtube.com/shorts/Zv4MRviP0eY)
 - [PlayStation HackerOne: More Bug Reports Resolved](https://www.youtube.com/shorts/ZtYixCqsGJM)
 - [Kstuff-NG 1.03 Beta: PS5 FPKG Installation Fixes](https://www.youtube.com/shorts/pOkZyX7F-kI)
-- [PS4 14.04 Update and Kernel-Dumping Claim](https://www.youtube.com/shorts/8ZUc6r2UTz8)
-- [I Added My Own Radio Station to GTA 6! &lpar;Jailbroken PS5&rpar;](https://www.youtube.com/watch?v=i1Ov8ou3CSM)
-- [PS5 14.40 Test System: GTA 6 Version Check](https://www.youtube.com/shorts/YfZlozHEnqk)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
