@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [PS5 13.60 Jailbreak Just Got a LOT Faster and Offline Support with Wobkot!](https://www.youtube.com/watch?v=IuAOVF_RyWs)
 - [OnionHEN v1.0.0-beta2: PS5 Toolbox Update](https://www.youtube.com/shorts/1ycRZ5bJwSs)
 - [PS4 Homebrew Store 4.7 Gets a New UI](https://www.youtube.com/shorts/1e6CNQkZCCE)
 - [PS4 NoBD Toolkit 2.05: Update With a Broken Blu-ray Drive](https://www.youtube.com/shorts/UYhz475dFyc)
 - [GTA 6 Custom Radio: VI-Patch 1.9.2 Fixes](https://www.youtube.com/shorts/yDuqBig5DWw)
-- [How to Run Homebrew on Switch 2 &lpar;CivSwitch Full Guide&rpar;](https://www.youtube.com/watch?v=tjseTlrjb04)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
