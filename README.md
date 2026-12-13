@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [PS4 14.04 Jailbreak Demo: What the Video Shows](https://www.youtube.com/shorts/65_WdeYIyEw)
+- [PS5 14.40 Game Dumping, FPKG and Kstuff Update](https://www.youtube.com/shorts/UM-RloW2kHA)
+- [I Turned My PS4 Into a Local AI Server!](https://www.youtube.com/watch?v=nec-JhwcAyk)
 - [PS5 14.40 Demo: Iron Lung and Minecraft](https://www.youtube.com/shorts/WYa3AqEfcJA)
 - [PlayStation Homebrew News &lpar;PS5 14.40/PS4 14.04 Jailbreaks, Backups &amp; nexHEN&rpar;](https://www.youtube.com/watch?v=NdU16TVf1Dg)
-- [nexHEN for PS5 and PS4 Released! Let’s Give It a Spin!](https://www.youtube.com/watch?v=C1juQzNdUkc)
-- [PS5 13.60 Jailbreak Just Got a LOT Faster and Offline Support with Wobkot!](https://www.youtube.com/watch?v=IuAOVF_RyWs)
-- [OnionHEN v1.0.0-beta2: PS5 Toolbox Update](https://www.youtube.com/shorts/1ycRZ5bJwSs)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
