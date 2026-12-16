@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
-- [PlayStation Homebrew News &lpar;Windows 11 on PS5, nexHEN 1.10 &amp; Private GoldHEN 14.04 Build&rpar;](https://www.youtube.com/watch?v=OOrBvniJQNE)
-- [How to Create PS5 Game Folders With nexHEN](https://www.youtube.com/shorts/XDtI20FVLyQ)
-- [PS5 13.60 or Below? Speed-007 Says Don&#39;t Update](https://www.youtube.com/shorts/jEPeId1hfSA)
-- [PS4 14.04 Jailbreak Demo: What the Video Shows](https://www.youtube.com/shorts/65_WdeYIyEw)
-- [PS5 14.40 Game Dumping, FPKG and Kstuff Update](https://www.youtube.com/shorts/UM-RloW2kHA)
+- [PS4 6.xx Exploit Progress: Why noBD Owners Care](https://www.youtube.com/shorts/eh6COTLL6F0)
+- [Private GoldHEN on PS4 14.04: No Public Release Yet](https://www.youtube.com/shorts/J7LbXmJe64c)
+- [PS5-Tools 1.0.50: Scheduled Save Backups](https://www.youtube.com/shorts/1zBb7SGR5NE)
+- [PatchDL: Manage Official PS5 and PS4 Game Updates](https://www.youtube.com/shorts/ki7YI4K5jgo)
+- [Retro Emulators Inside GTA VI: Digamma 0.3.4](https://www.youtube.com/shorts/MJaGOItaqYA)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
