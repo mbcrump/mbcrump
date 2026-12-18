@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [PS4 14.04 Complete Setup Guide | GoldHEN, Games, Homebrew Store &amp; Themes](https://www.youtube.com/watch?v=85eYUNrXE7M)
+- [PS5 14.42 and PS4 14.05 Firmware Updates: What Sony Says](https://www.youtube.com/shorts/vdo9eVbLlic)
 - [Kstuff-NG 1.05 Reduces PS5 Background CPU Overhead](https://www.youtube.com/shorts/Mr15z3-czZw)
 - [PS4 14.04 Jailbreak Released and GoldHEN 2.4b19 Updated](https://www.youtube.com/shorts/EWba0w9p3eY)
 - [PlayStation Homebrew News &lpar;PS4 14.04 Jailbreak, Updated GoldHEN &amp; PS4/5 Firmware Updates&rpar;](https://www.youtube.com/watch?v=WLxwnjtayuQ)
-- [PS5 and PS4 Game Roundup: Incantation, GODBREAKERS and More](https://www.youtube.com/shorts/5hbFnFjMyNI)
-- [PS4 6.xx Exploit Progress: Why noBD Owners Care](https://www.youtube.com/shorts/eh6COTLL6F0)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
