@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [PatchDL 0.3.17 Explains Failed PS5 and PS4 Game Updates](https://www.youtube.com/shorts/6Hm_V_jjdt8)
 - [PS5 14.00 / 14.10 Jailbreak Released! Let&#39;s try it!](https://www.youtube.com/watch?v=sQ6g89VVWm0)
 - [CellEngine Shows Minecraft PS3 Edition Running on PS5](https://www.youtube.com/shorts/0S5db8pIq40)
 - [Jordy&#39;s PS5 14.xx Release Plans: What the Developer Said](https://www.youtube.com/shorts/MaAT4g8E0GY)
 - [PS4 14.04 Complete Setup Guide | GoldHEN, Games, Homebrew Store &amp; Themes](https://www.youtube.com/watch?v=85eYUNrXE7M)
-- [PS5 14.42 and PS4 14.05 Firmware Updates: What Sony Says](https://www.youtube.com/shorts/vdo9eVbLlic)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
