@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [PS5 and PS4 Game Roundup: Legacy of Kain, The Last Cube and More](https://www.youtube.com/shorts/dPM6u5BXPcs)
 - [OrbisNet Brings Community Online Play to PS4 Games](https://www.youtube.com/shorts/A6wZKe40KBk)
 - [PS5 Discord NG Adds Game Base Voice Chat and Go Live](https://www.youtube.com/shorts/kWYPXRBCCSU)
 - [PKG Zone Preview Inside the PS5 Store Interface](https://www.youtube.com/shorts/X2KV4explHo)
 - [PatchDL 0.3.17 Explains Failed PS5 and PS4 Game Updates](https://www.youtube.com/shorts/6Hm_V_jjdt8)
-- [PS5 14.00 / 14.10 Jailbreak Released! Let&#39;s try it!](https://www.youtube.com/watch?v=sQ6g89VVWm0)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
