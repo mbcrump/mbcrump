@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [Kraken Jailbreak with AniketosHEN &lpar;PS5 14.00-14.10&rpar;](https://www.youtube.com/watch?v=3uTNV6em2nc)
 - [PS5 Native KFC Store | Watch the Custom Catalog in Action](https://www.youtube.com/shorts/SrRdGQZLk1Q)
 - [GoldHEN on PS4 | Two Builds, Two Different Crash Fixes](https://www.youtube.com/shorts/vHA8zcHJOpU)
 - [Copy PS5 Saves to Your PC Without a Jailbreak](https://www.youtube.com/shorts/zN4OGPEEDhs)
 - [Kstuff-NG v1.05 and the Unofficial PS5 Build Explained](https://www.youtube.com/shorts/kTryLgLtI-o)
-- [PS5 Updates : ElNino, Kraken and Blu-Point](https://www.youtube.com/shorts/g3T7flAqCcI)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
