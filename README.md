@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [PS5 14.42 Jailbreak Guide: KStuff-NG 1.06, Offline Setup &amp; Homebrew](https://www.youtube.com/watch?v=fVD52x55qhk)
 - [Offline ElNino WebKit Autoloader Installer for PS5 14.00-14.42](https://www.youtube.com/watch?v=7A9YfXIbpU4)
 - [PS5 14.42 Jailbreak: Failed Once, Then Worked](https://www.youtube.com/shorts/eAaOMEdBrTE)
 - [AniketosHEN Changes Your PS5 Home Screen](https://www.youtube.com/shorts/fE0G_OiaDM0)
 - [PS5 14.42: What Actually Works?](https://www.youtube.com/shorts/fNjPgVHOYys)
-- [Merry Christmas! PS5 14.42 Jailbreak has ARRIVED!](https://www.youtube.com/watch?v=vklVHMT_S5M)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
