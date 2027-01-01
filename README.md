@@ -16,11 +16,11 @@ I make YouTube videos and live stream topics regarding console hacking on YouTub
 </div>
 
 <!-- YOUTUBE:START -->
+- [PSP Games on PlayStation Portal! Q-HEN Offline Demo](https://www.youtube.com/shorts/yRyXupczDM0)
 - [Save Editor for PS5 and PS4 Saves That Runs on the Console!](https://www.youtube.com/watch?v=RCzq0gJ7F5I)
 - [Q-HEN: Android 15 for the PlayStation Portal is HERE!](https://www.youtube.com/watch?v=aZYbnG3zzrA)
 - [PS5 14.42 Jailbreak Guide: KStuff-NG 1.06, Offline Setup &amp; Homebrew](https://www.youtube.com/watch?v=fVD52x55qhk)
 - [Offline ElNino WebKit Autoloader Installer for PS5 14.00-14.42](https://www.youtube.com/watch?v=7A9YfXIbpU4)
-- [PS5 14.42 Jailbreak: Failed Once, Then Worked](https://www.youtube.com/shorts/eAaOMEdBrTE)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://youtube.com/mbcrump)
